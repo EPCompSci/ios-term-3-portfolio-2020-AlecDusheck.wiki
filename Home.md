@@ -1,0 +1,1 @@
+![Resume](https://github.com/EPCompSci/ios-term-3-portfolio-2020-AlecDusheck/blob/master/image.png?raw=true)
